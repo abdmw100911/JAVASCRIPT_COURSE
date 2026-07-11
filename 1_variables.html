@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>intro and variables</title>
+</head>
+<body>
+    
+   <script>
+    /*
+    3 ways to declare variables -> var , let , const
+
+    1. var : 
+    # it is globally or functionally scoped
+    # it can be redeclared
+    # can be declared without initialization
+    #can be updated
+
+    2. let 
+    # it is block scoped
+    # it cannot be redeclared within its scope
+    # it can be decalred without initialization 
+    # it can be updated 
+
+    3. const 
+    # it is block scoped 
+    # it cannot be redeclared within its scope
+    # it cannot be decalred without initialization 
+    # it cannot be updated 
+    */
+
+    //functional scope : variables declared inside a function and are accessible in function only 
+
+    //block scope : variables declared inside {} curly braces
+
+
+    // 1st point of difference in variables 
+    //var is global scope or function scope and let and const is block scoped
+
+    function scopeCheckOfVariables(){
+        //function scope
+
+        if(true){
+            //block scope
+            var a = " i am accessible anywhere in the function";
+            let b = " i am stuck in if block";
+            const c = "i am stuck in if block too";
+
+            console.log(a); //works
+            console.log(b); //works 
+        }
+
+        console.log(a); //works
+        console.log(b); //error , b is only accessible in if block
+        
+    }
+
+    scopeCheckOfVariables();
+   </script> 
+</body>
+</html>
