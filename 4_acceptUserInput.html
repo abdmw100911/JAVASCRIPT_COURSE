@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>accepting user input</title>
+</head>
+<body>
+    <h1 id="h1">Hello</h1>
+    <h2 id="h2">Hello</h2>
+
+    <label for="text-input">Enter your username</label>
+    <input type="text" name="" id="text-input">
+    <button id="submit">Submit</button>
+    <script>
+        //how to accept user input
+        //easy way - window prompt
+        let username = window.prompt("enter your username");
+        document.getElementById("h1").textContent = `Hello ${username}`;
+
+
+        //professional way - textbox
+        let username1;
+        
+        document.getElementById("submit").onclick = ()=>{
+            username1 = document.getElementById("text-input").value;
+            document.getElementById("h2").textContent = `Hello ${username1}`;
+        }
+    </script>
+</body>
+</html>

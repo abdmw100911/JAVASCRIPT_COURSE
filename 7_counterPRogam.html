@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counterProgam</title>
+    <style>
+        #count{
+            font-size: 50px;
+            text-align: center;
+        }
+        #button-container{
+            text-align: center;
+        }
+        .buttons{
+            border: 2px solid white;
+            background-color: rgb(54, 159, 197);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="count">0</h1>
+    <div id="button-container">
+        <button id="increase-button" class="buttons">increase</button>
+        <button id="reset-button" class="buttons">reset</button>
+        <button id="decrease-button" class="buttons">decrease</button>
+    </div>
+    <script>
+        //assigning html elements to variables 
+        const increaseButton = document.getElementById("increase-button");
+        const decreaseButton = document.getElementById("decrease-button");
+        const resetButton = document.getElementById("reset-button");
+        const count = document.getElementById("count");
+
+        let num = 0;
+
+        increaseButton.onclick = ()=>{
+            num++;
+            count.textContent = num;
+        }
+        decreaseButton.onclick = ()=>{
+            num--;
+            count.textContent = num;
+        }
+        resetButton.onclick = ()=>{
+            num = 0;
+            count.textContent = num;
+        }
+        
+    </script>
+</body>
+</html>

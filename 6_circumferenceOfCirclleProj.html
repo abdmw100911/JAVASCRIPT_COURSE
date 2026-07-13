@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>circumference</title>
+    
+</head>
+<body>
+    <h1>Enter Radius of the circle</h1>
+    <label for="rInput">radius: </label>
+    <input type="text" id="rInput"><br><br>
+    <button id="submit-button">Submit</button>
+    <h3 id="myH3"></h3>
+    <script>
+        //it is recommended to keep variable name all capital when using const
+        //and when accepting number or boolean in it
+        const PI = 3.14;
+        document.getElementById("submit-button").onclick = ()=>{
+            let radius = document.getElementById("rInput").value;
+            radius = Number(radius);
+            let circumference = 2 * PI * radius;
+            document.getElementById("myH3").textContent = `${circumference} cm`
+        }
+
+    </script>
+</body>
+</html>
