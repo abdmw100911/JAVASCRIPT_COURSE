@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Generator</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        #roll-button{
+            font-size: 20px;
+            border-radius: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        #roll-result{
+            font-size: 40px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <label id = "roll-result"></label>
+    <button id="roll-button">
+        Roll Dice
+    </button>
+    <script>
+        //storing elements in variables 
+        const rollButton = document.getElementById("roll-button");
+
+        const rollResult = document.getElementById("roll-result");
+
+        let rNum;
+        rollButton.onclick = ()=>{
+            let max = 6;
+            let min = 1;
+            rNum = Math.floor(Math.random() * (max - min + 1)) + min;
+            rollResult.textContent = rNum;
+        }
+    </script>
+    <script>
+        //Math.random() will generate a number between 0 and 1
+
+        let randomNum;
+
+        //will generate a number between 0 and 1 in decimals
+        //randomNum = Math.random();
+
+        //will generate a number between 0 and 10 with decimals
+        randomNum = Math.random()*6;
+
+        //decimals are removed through ceil method of math object
+        randomNum = Math.ceil(Math.random() * 6);
+
+        //will generate whole number between 0 and 100
+        randomNum = Math.ceil(Math.random() * 100);
+
+        // to generate a number between a certain range
+
+        let min = 50;
+        let max = 100;
+        randomNum = Math.floor(Math.random() * (max - min + 1)) + min;
+
+
+
+        console.log(randomNum);
+    </script>
+</body>
+</html>
