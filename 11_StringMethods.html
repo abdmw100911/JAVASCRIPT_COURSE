@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String methods</title>
+</head>
+<body>
+    <script>
+        let username = "Abdullah Mewawala     ";
+
+        //.charAt() : pass index , it will give character at that index 
+        console.log(username.charAt(5));
+
+        //.indexof(): will give first occurence of a char
+        console.log(username.indexOf('u'));
+
+        //.lastIndexOf(): will give last occurence of a char
+        console.log(username.lastIndexOf('a'));
+
+        console.log(username.length);
+
+        //.trim() : will remove white space from either side of the string
+        username = username.trim();
+        console.log(username);
+
+        console.log(username.toUpperCase());
+        console.log(username.toLowerCase());
+
+        //.repeat(n) : repeat string n number of times
+        console.log(username.repeat(2))
+
+        //returns boolean value
+        //.startsWith(), .endsWith(), .includes()
+        console.log(username.startsWith('A'));
+        console.log(username.endsWith('b'));
+        console.log(username.includes(' '));
+
+        //.replaceAll("target", "replace value")
+        console.log(username.replaceAll("a","b"));
+
+        //.padStart(length,"value")
+        //.padEnd(length,"value");
+        //pad the string with the value until it fits the given length
+        console.log(username.padStart(20,"x"));
+        console.log(username.padEnd(20,"x"));
+
+    </script>
+</body>
+</html>
