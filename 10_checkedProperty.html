@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>checked property</title>
+    <style>
+        body{
+            font-size: 30px;
+        }
+        #submitButton{
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <label for="myCheckbox">Subscribe</label>
+    <input type="checkbox" id="myCheckbox">
+    <br><br>
+
+
+    <label for="visaButton">Visa</label>
+    <input type="radio" id="visaButton" name="payment"><br>
+
+    <label for="masterCardButton">Master Card</label>
+    <input type="radio" id="masterCardButton" name="payment"><br>
+
+    <label for="payPalButton">Pay Pal</label>
+    <input type="radio" id="payPalButton" name="payment"><br><br>
+
+    <button id="submitButton">
+        Submit
+    </button>
+
+    <p id="subResult"></p>
+
+    <p id="cardResult"></p>
+
+    <script>
+        //.checked determines the checked state of an html checkbox or radio button
+
+        const myCheckbox = document.getElementById("myCheckbox");
+        const visaButton = document.getElementById("visaButton");
+        const masterCardButton = document.getElementById("masterCardButton");
+        const payPalButton = document.getElementById("payPalButton");
+        const submitButton = document.getElementById("submitButton");
+        const subResult = document.getElementById("subResult");
+        const cardResult = document.getElementById("cardResult");
+
+        submitButton.onclick = ()=>{
+            if(myCheckbox.checked){
+                subResult.textContent = `You are Subscribed`;
+            }
+            else{
+                subResult.textContent = `You are Not Subscribed`;
+            }
+
+            if(visaButton.checked){
+                cardResult.textContent = 'You chose Visa';
+            }
+            else if(masterCardButton.checked){
+                cardResult.textContent = 'You chose Master Card';
+            }
+            else if(payPalButton.checked){
+                cardResult.textContent = 'You chose PayPal';
+            }
+            else{
+                cardResult.textContent = 'Please choose a payment method';
+            }
+        }
+
+    </script>
+</body>
+</html>
